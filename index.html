@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <!-- Question1: Mark Sheet -->
+    <div class="section">
+        <h3>Question 1: Mark Sheet</h3>
+        <input type="text" id="studentName" placeholder="Student Name"><br>
+        <input type="text" id="rollNo" placeholder="Roll Number"><br>
+        <input type="number" id="math" placeholder="Math Marks (0-100)" min="0" max="100"><br>
+        <input type="number" id="science" placeholder="Science Marks (0-100)" min="0" max="100"><br>
+        <input type="number" id="english" placeholder="English Marks (0-100)" min="0" max="100"><br>
+        <input type="number" id="history" placeholder="History Marks (0-100)" min="0" max="100"><br>
+        <input type="number" id="computer" placeholder="Computer Marks (0-100)" min="0" max="100"><br>
+        <button onclick="generateMarkSheet()">Generate Mark Sheet</button>
+        <div id="q1Output" class="output"></div>
+    </div>
+
+    <!-- Question2: Reduce -->
+    <div class="section">
+        <h3>Question 2: Manual Reduce</h3>
+        <input type="text" id="reduceInput" placeholder="Enter numbers (comma separated)">
+        <button onclick="performReduce()">Calculate Sum & Product</button>
+        <div id="q2Output" class="output"></div>
+    </div>
+
+    <!-- Question3: Reverse Array -->
+    <div class="section">
+        <h3>Question 3: Reverse Array In-Place</h3>
+        <input type="text" id="reverseInput" placeholder="Enter numbers (comma separated)">
+        <button onclick="performReverse()">Reverse Array</button>
+        <div id="q3Output" class="output"></div>
+    </div>
+
+    <!-- Question4: Merge Arrays -->
+    <div class="section">
+        <h3>Question 4: Merge Two Arrays</h3>
+        <input type="text" id="mergeInput1" placeholder="First array (comma separated)"><br>
+        <input type="text" id="mergeInput2" placeholder="Second array (comma separated)">
+        <button onclick="performMerge()">Merge Arrays</button>
+        <div id="q4Output" class="output"></div>
+    </div>
+
+    <!-- Question5: Reverse Words -->
+    <div class="section">
+        <h3>Question 5: Reverse Words</h3>
+        <input type="text" id="sentenceInput" placeholder="Enter a sentence">
+        <button onclick="performReverseWords()">Reverse Words</button>
+        <div id="q5Output" class="output"></div>
+    </div>
+
+    <!-- Question6: Hoisting Demo -->
+    <div class="section">
+        <h3>Question 6: Hoisting Demo</h3>
+        <button onclick="showHoisting()">Show Hoisting Examples</button>
+        <div id="q6Output" class="output"></div>
+    </div>
+
+    <!-- Question7: Login with Hoisting Bug -->
+    <div class="section">
+        <h3>Question 7: Login Validation</h3>
+        <input type="text" id="loginUsername" placeholder="Username"><br>
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="performLogin()">Login</button>
+        <div id="q7Output" class="output"></div>
+    </div>
+
+    <!-- Question8: Email Templates -->
+    <div class="section">
+        <h3>Question 8: Email Templates</h3>
+        <select id="emailType">
+            <option value="welcome">Welcome Email</option>
+            <option value="order">Order Confirmation</option>
+            <option value="reset">Password Reset</option>
+        </select><br>
+        <input type="text" id="emailName" placeholder="Recipient Name"><br>
+        <input type="text" id="emailExtra" placeholder="Company/Order ID"><br>
+        <input type="text" id="emailAmount" placeholder="Email/Amount">
+        <button onclick="generateEmailTemplate()">Generate Email</button>
+        <div id="q8Output" class="output"></div>
+    </div>
+
+    <!-- Question9: Performance Demo -->
+    <div class="section">
+        <h3>Question 9: Template Performance</h3>
+        <input type="text" id="perfInput" placeholder="Enter items (comma separated)">
+        <button onclick="testPerformance()">Test Performance</button>
+        <div id="q9Output" class="output"></div>
+    </div>
+
+</body>
+<script src="app.js"></script>
+</html>
